@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ucapan Ulang Tahun</title>
+<title>Renjun's Birthday</title>
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
 <style>
 body {
@@ -160,11 +160,11 @@ img {max-width:80%; border-radius:16px; box-shadow:0 4px 16px rgba(0,0,0,0.3); m
       <!-- <h1>Kata-kata ❤️</h1> -->
       <img src="renjun.gif" alt="renjun">
       <p>
-        🎊💛🌱💚🎊 <br>
+        🎊💛🌱💚🎊 <br><br>
 
-        This day is Renjun's Birthday <br>
+        Renjun's Birthday <br>
 
-        23-03-2000
+        ~ 23th March 2000 ~
       </p>
     </div>
     <div class="nav-btns">
@@ -191,7 +191,7 @@ img {max-width:80%; border-radius:16px; box-shadow:0 4px 16px rgba(0,0,0,0.3); m
 </div>
 
 <!-- Tombol musik toggle -->
-<button id="musicToggle" onclick="toggleMusic()">▶ Play Musik</button>
+<button id="musicToggle" onclick="toggleMusic()">▶ Play Music</button>
 
 <script>
 let currentSlide=1;
@@ -236,10 +236,11 @@ function deleteNum(){
 let audio=new Audio("musik.mp3"); audio.loop=true;
 let isPlaying=false;
 function toggleMusic(){
-  if(isPlaying){audio.pause(); isPlaying=false; document.getElementById('musicToggle').innerText="▶ Play Musik";}
-  else{audio.play(); isPlaying=true; document.getElementById('musicToggle').innerText="⏸ Stop Musik";}
+  if(isPlaying){audio.pause(); isPlaying=false; document.getElementById('musicToggle').innerText="▶ Play Music";}
+  else{audio.play(); isPlaying=true; document.getElementById('musicToggle').innerText="⏸ Stop Music";}
 }
-
+  
+//Balon
 const canvas = document.getElementById("canvas");
 const ctx = canvas.getContext("2d");
 
@@ -325,14 +326,6 @@ window.addEventListener("resize", () => {
   canvas.width = window.innerWidth;
   canvas.height = window.innerHeight;
 });
-
-// Partikel love
-// const canvas=document.getElementById("canvas"); const ctx=canvas.getContext("2d");
-// canvas.width=window.innerWidth; canvas.height=window.innerHeight;
-// class Heart{constructor(){this.x=Math.random()*canvas.width; this.y=canvas.height+Math.random()*100; this.size=10+Math.random()*20; this.speed=0.5+Math.random()*1.5; this.alpha=0.5+Math.random()*0.5; this.color="rgba(255,0,100,"+this.alpha+")";}draw(){ctx.save();ctx.translate(this.x,this.y);ctx.fillStyle=this.color;ctx.beginPath();ctx.moveTo(0,-this.size/2);ctx.bezierCurveTo(this.size/2,-this.size,this.size,-this.size/4,0,this.size);ctx.bezierCurveTo(-this.size,-this.size/4,-this.size/2,-this.size,0,-this.size/2);ctx.closePath();ctx.fill();ctx.restore();}update(){this.y-=this.speed;if(this.y<-50){this.y=canvas.height+50;this.x=Math.random()*canvas.width;}this.draw();}}
-// let hearts=[]; for(let i=0;i<40;i++){hearts.push(new Heart());}
-// function animate(){ctx.clearRect(0,0,canvas.width,canvas.height);hearts.forEach(h=>h.update()); requestAnimationFrame(animate);}
-// animate(); window.addEventListener("resize",()=>{canvas.width=window.innerWidth; canvas.height=window.innerHeight;});
 </script>
 
 </body>
